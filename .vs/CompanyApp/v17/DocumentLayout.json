@@ -1,0 +1,226 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Equilap41\\source\\repos\\CompanyApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C1CFCCAB-8D09-42C2-9E50-985D916F84FC}|CompanyApp\\CompanyApp.csproj|c:\\users\\equilap41\\source\\repos\\companyapp\\companyapp\\companyviewpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1CFCCAB-8D09-42C2-9E50-985D916F84FC}|CompanyApp\\CompanyApp.csproj|solutionrelative:companyapp\\companyviewpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1CFCCAB-8D09-42C2-9E50-985D916F84FC}|CompanyApp\\CompanyApp.csproj|C:\\Users\\Equilap41\\source\\repos\\CompanyApp\\companyapp\\companyviewpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{C1CFCCAB-8D09-42C2-9E50-985D916F84FC}|CompanyApp\\CompanyApp.csproj|solutionrelative:companyapp\\companyviewpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1CFCCAB-8D09-42C2-9E50-985D916F84FC}|CompanyApp\\CompanyApp.csproj|C:\\Users\\Equilap41\\source\\repos\\CompanyApp\\companyapp\\companymaster.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{C1CFCCAB-8D09-42C2-9E50-985D916F84FC}|CompanyApp\\CompanyApp.csproj|solutionrelative:companyapp\\companymaster.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1CFCCAB-8D09-42C2-9E50-985D916F84FC}|CompanyApp\\CompanyApp.csproj|C:\\Users\\Equilap41\\source\\repos\\CompanyApp\\companyapp\\companymaster.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1CFCCAB-8D09-42C2-9E50-985D916F84FC}|CompanyApp\\CompanyApp.csproj|solutionrelative:companyapp\\companymaster.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1CFCCAB-8D09-42C2-9E50-985D916F84FC}|CompanyApp\\CompanyApp.csproj|C:\\Users\\Equilap41\\source\\repos\\CompanyApp\\companyapp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C1CFCCAB-8D09-42C2-9E50-985D916F84FC}|CompanyApp\\CompanyApp.csproj|solutionrelative:companyapp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 305,
+          "SelectedChildIndex": 31,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{bdb66994-1ae7-31f2-baea-81e782782493}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{33c88fe3-43b3-374e-9aac-c4679036dce0}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CompanyViewPage.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\CompanyApp\\CompanyApp\\CompanyViewPage.aspx.cs",
+              "RelativeDocumentMoniker": "CompanyApp\\CompanyViewPage.aspx.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\CompanyApp\\CompanyApp\\CompanyViewPage.aspx.cs",
+              "RelativeToolTip": "CompanyApp\\CompanyViewPage.aspx.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAAHMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T05:40:47.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CompanyViewPage.aspx",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\CompanyApp\\CompanyApp\\CompanyViewPage.aspx",
+              "RelativeDocumentMoniker": "CompanyApp\\CompanyViewPage.aspx",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\CompanyApp\\CompanyApp\\CompanyViewPage.aspx",
+              "RelativeToolTip": "CompanyApp\\CompanyViewPage.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-23T05:40:09.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CompanyMaster.aspx",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\CompanyApp\\CompanyApp\\CompanyMaster.aspx",
+              "RelativeDocumentMoniker": "CompanyApp\\CompanyMaster.aspx",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\CompanyApp\\CompanyApp\\CompanyMaster.aspx",
+              "RelativeToolTip": "CompanyApp\\CompanyMaster.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-23T05:32:16.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CompanyMaster.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\CompanyApp\\CompanyApp\\CompanyMaster.aspx.cs",
+              "RelativeDocumentMoniker": "CompanyApp\\CompanyMaster.aspx.cs",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\CompanyApp\\CompanyApp\\CompanyMaster.aspx.cs",
+              "RelativeToolTip": "CompanyApp\\CompanyMaster.aspx.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAuwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T05:36:19.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Equilap41\\source\\repos\\CompanyApp\\CompanyApp\\Web.config",
+              "RelativeDocumentMoniker": "CompanyApp\\Web.config",
+              "ToolTip": "C:\\Users\\Equilap41\\source\\repos\\CompanyApp\\CompanyApp\\Web.config",
+              "RelativeToolTip": "CompanyApp\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-23T05:34:55.169Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
